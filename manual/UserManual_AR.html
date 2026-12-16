@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>دليل المستخدم الشامل — PTZ Camera Pro Controller v4.3 Pro</title>
+<title>دليل المستخدم الشامل — PTZ Camera Pro Controller v4.3.2 Pro</title>
+<link rel="icon" type="image/png" href="../assets/logo.png">
 <style>
   :root {
     --bg: #0b1120;
@@ -154,7 +155,7 @@
 
   <div class="hero">
     <div class="badge-row">
-      <span class="badge">الإصدار v4.3 Pro</span>
+      <span class="badge">الإصدار v4.3.2 Pro</span>
       <span class="badge green">Windows 10 / 11 • Portable EXE</span>
       <span class="badge purple">BroadcastToolsStudio</span>
     </div>
@@ -209,7 +210,7 @@
         <tr><td><strong><code>🎮 يد</code> / <code>⌨ كيبورد</code> / <code>🌐 عامة</code></strong></td><td>تفعيل يد التحكم Xbox/Joystick، تفعيل اختصارات الكيبورد، وتفعيل الاختصارات العامة التي تعمل حتى أثناء استخدام vMix.</td></tr>
         <tr><td><strong><code>ON</code> / <code>OFF</code> / <code>↻ ريستارت</code></strong></td><td>تشغيل الكاميرا النشطة، أو وضعها في السكون (OFF)، أو عمل إعادة تشغيل كاملة (Reboot).</td></tr>
         <tr><td><strong><code>⚡ الكل ON</code> / <code>⏻ الكل OFF</code></strong></td><td>تشغيل أو إطفاء جميع الكاميرات المتصلة (من 1 إلى 6) دفعة واحدة بالتوازي وبسرعة فائقة (~1 ثانية).</td></tr>
-        <tr><td><strong><code>Help ▾</code> (في الزاوية اليسرى)</strong></td><td>قائمة منسدلة مستقلة تضم: <strong><code>📖 User Manual</code></strong> (هذا الدليل)، <strong><code>🔄 التحقق من التحديثات</code></strong>، و <strong><code>🌐 الموقع الرسمي</code></strong>.</td></tr>
+        <tr><td><strong><code>Help ▾</code> (في الزاوية اليسرى)</strong></td><td>قائمة منسدلة مستقلة تضم: <strong><code>📖 User Manual</code></strong> (هذا الدليل)، <strong><code>🔄 التحقق من التحديثات</code></strong>، <strong><code>🌐 الموقع الرسمي</code></strong>، و <strong><code>💬 الدعم والآراء / الإبلاغ عن مشكلة</code></strong>.</td></tr>
       </tbody>
     </table>
   </section>
@@ -277,12 +278,18 @@
   </section>
 
   <section id="tracking" class="card">
-    <h2>6. التتبع التلقائي للشيخ (AI Auto-Tracking)</h2>
+    <h2>6. التتبع التلقائي المتطور للشيخ (AI Auto-Tracking &amp; Safe Zone)</h2>
     <ul>
-      <li>تتغير ألوان الأزرار تلقائياً حسب حالة التتبع الحقيقية: يضيء <strong><code>✔ التتبع يعمل (ON)</code></strong> بالأخضر عند التشغيل، ويضيء <strong><code>■ التتبع متوقف (OFF)</code></strong> بالأحمر عند الإيقاف.</li>
-      <li><strong><code>👤 شخص واحد (الشيخ)</code>:</strong> مثالي لمتابعة الخطيب على المنبر وتجاهل حركة الآخرين.</li>
-      <li><strong><code>👥 تأطير تلقائي</code>:</strong> يوسّع أو يضيّق الإطار تلقائياً حسب وجود الأشخاص.</li>
+      <li>تتغير ألوان الأزرار تلقائياً حسب حالة التتبع الحقيقية: يضيء <strong><code>✔ التتبع يعمل (ON)</code></strong> بالأخضر عند التشغيل (مع شارة <code>🎯</code> على زر الكاميرا في الأعلى)، ويضيء <strong><code>■ التتبع متوقف (OFF)</code></strong> بالأحمر عند الإيقاف.</li>
+      <li><strong><code>👤 شخص واحد (الشيخ)</code> / <code>👥 تأطير تلقائي</code>:</strong> لمتابعة الخطيب على المنبر وتجاهل حركة الآخرين أو ضبط الإطار تلقائياً.</li>
       <li><strong><code>◀ يسار</code> / <code>🔒 تثبيت الهدف</code> / <code>يمين ▶</code>:</strong> لتغيير الشخص المتابع أو قفل الهدف الحالي.</li>
+      <li><strong>⚙ خيارات التتبع المتقدمة وحدود المنبر الآمنة (جديد في v4.3.2):</strong>
+        <ul>
+          <li><strong>سرعة التتبع (`بطيء سينمائي / متوسط / سريع`)</strong> و<strong>حجم التأطير (`قريب / نصف جسم / جسم كامل`)</strong>.</li>
+          <li><strong>🛡 حارس منطقة المنبر الآمنة:</strong> وجّه الكاميرا لحد يسار المنبر واضغط <code>📌 حفظ حد يسار المنبر</code>، ثم لحد اليمين واضغط <code>📌 حفظ حد يمين المنبر</code>، وفعّل <code>🛡 حارس المنبر</code> — إذا انحرف التتبع بالخطأ نحو الجمهور يعيد البرنامج الكاميرا تلقائياً لموقع 1 (المنبر) ويستأنف التتبع!</li>
+          <li><strong>▶ استئناف التتبع تلقائياً على موقع 1 (المنبر)</strong> + <strong>🔒 قفل أزرار تغيير الهدف أثناء البث (`LIVE`)</strong>.</li>
+        </ul>
+      </li>
     </ul>
   </section>
 
@@ -345,20 +352,24 @@
   </section>
 
   <section id="isp" class="card">
-    <h2>11. ضبط وتوحيد ألوان مخرج 3G-SDI (ISP) والنسخ الاحتياطي</h2>
+    <h2>11. الذكاء الاصطناعي للألوان (AI Auto-Color) وضبط مخرج 3G-SDI الكامل</h2>
+    <div class="shot">
+      <img src="images/v43_11_ai_color.png" alt="الضبط الذكي التلقائي للألوان ومطابقة الكاميرات بالذكاء الاصطناعي">
+      <div class="cap">جديد في v4.3.2: نافذة الضبط الذكي التلقائي للألوان والإضاءة (AI Auto-Color) — تعمل محلياً بدون إنترنت مع معاينة (قبل/بعد)، مخطط RGB Histogram، ومطابقة ألوان جميع الكاميرات تلقائياً.</div>
+    </div>
     <div class="shot">
       <img src="images/v43_02_full_isp.png" alt="وضع المهندس الكامل وتعديل الألوان">
-      <div class="cap">وضع المهندس الكامل: عمود تعديل الألوان (ISP / توازن الأبيض / التعريض ومنع الوميض 50Hz) وسجل أوامر VISCA.</div>
+      <div class="cap">لوحة الألوان الكاملة (ISP / توازن الأبيض / التعريض): تضم Red/Blue Tuning، حرارة اللون بالكلفن، حساسية AWB، Gamma، DRC، AE Brightness، B&amp;W، وأزرار استعادة الافتراضي.</div>
     </div>
     <ul>
-      <li>من <strong><code>⚙ الإعدادات ← 👁 إظهار / إخفاء القوالب</code></strong> يمكنك إخفاء عمود الألوان أثناء البث (<strong>وضع البث البسيط</strong>) واستخراجه وقت الحاجة فقط (<strong>وضع المهندس الكامل</strong>).</li>
-      <li>اضبط السطوع، التباين، التشبع، الحدة، <code>3D NR</code>، سقف الكسب، توازن الأبيض (مع معايرة <code>One-Push</code> لإنارة LED)، ومانع الوميض <code>50Hz</code>.</li>
-      <li>استخدم <strong><code>📋 نسخ ألوان الكاميرا النشطة إلى كل الكاميرات المتصلة</code></strong> لتوحيد شكل الصورة عبر جميع الكاميرات في vMix، وتبويب <strong><code>💾 نسخ احتياطي وأدوات</code></strong> لتصدير/استيراد ملف <code>JSON</code> الشامل.</li>
+      <li><strong>🧠 زر <code>AI ألوان</code> في الشريط العلوي:</strong> يحلل بكسلات الصورة الحية محلياً (السطوع، الظلال، المناطق المحروقة، توازن RGB، التشبع، والضجيج) ويضبط الكاميرا تلقائياً بحلقة تصحيح تكرارية مع <strong>معاينة قبل/بعد</strong> وزر <strong><code>↺ تراجع واستعادة الأصلي</code></strong>.</li>
+      <li><strong>🎯 مطابقة ألوان الكاميرات تلقائياً (AI Multi-Camera Match):</strong> اختر كاميرا مرجعية صورتها ممتازة (مثلاً كاميرا 1) ليقوم المحرك بتحليل وضبط سطوع وألوان الكاميرات الأخرى (2–6) تلقائياً لتتطابق معها في vMix.</li>
+      <li><strong>لوحة ISP الكاملة (قابلة للإخفاء والإظهار من الإعدادات):</strong> تضم الآن <code>Red/Blue Gain Tuning (-10..+10)</code> (تعمل حتى مع Auto WB)، <code>حرارة اللون بالكلفن (2500K–8000K)</code>، <code>حساسية AWB (High/Normal/Low)</code>، <code>المدى الديناميكي DRC (0–8)</code>، <code>Gamma (0–4)</code>، <code>AE Brightness</code>، وضع <code>أبيض وأسود B&amp;W</code>، ومانع الوميض <code>50Hz</code> مع أزرار <code>↺ افتراضي</code> لكل قسم وتصدير/استيراد <code>JSON</code> شامل.</li>
     </ul>
   </section>
 
   <footer>
-    <strong>PTZ Camera Pro Controller v4.3 Pro</strong> &nbsp;•&nbsp; <strong>BroadcastToolsStudio</strong><br>
+    <strong>PTZ Camera Pro Controller v4.3.2 Pro</strong> &nbsp;•&nbsp; <strong>BroadcastToolsStudio</strong><br>
     ملف التشغيل المحمول: <code>PTZController_Portable.exe</code> &nbsp;•&nbsp; Windows 11 Broadcast Studio Edition
   </footer>
 
