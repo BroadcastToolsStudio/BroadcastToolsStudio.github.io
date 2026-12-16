@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل المستخدم الشامل — PTZ Camera Pro Controller v4.3 Pro</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --card: #141e33;
+    --surface: #1e293b;
+    --border: #2e3d55;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --blue: #0ea5e9;
+    --sky: #38bdf8;
+    --green: #22c55e;
+    --red: #ef4444;
+    --purple: #8b5cf6;
+    --amber: #f59e0b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    line-height: 1.78;
+    font-size: 15px;
+  }
+  .container { max-width: 1120px; margin: 0 auto; padding: 26px 20px 64px; }
+  .hero {
+    background: linear-gradient(135deg, #0f1b36 0%, #172554 55%, #1e1b4b 100%);
+    border: 1.5px solid var(--blue);
+    border-radius: 18px;
+    padding: 30px 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+  }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 700;
+    background: rgba(14,165,233,0.2);
+    border: 1px solid var(--sky);
+    color: #e0f2fe;
+  }
+  .badge.purple { background: rgba(139,92,246,0.22); border-color: #c4b5fd; color: #ede9fe; }
+  .badge.green { background: rgba(34,197,94,0.2); border-color: #4ade80; color: #dcfce7; }
+  .hero h1 { margin: 0 0 8px; font-size: 30px; color: #fff; }
+  .hero p { margin: 0; color: #cbd5e1; font-size: 15.5px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .btn {
+    background: var(--blue);
+    color: #fff;
+    border: none;
+    border-radius: 9px;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn.secondary { background: var(--surface); border: 1px solid var(--border); }
+  .btn:hover { filter: brightness(1.1); }
+  .toc {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-bottom: 24px;
+  }
+  .toc h2 { margin: 0 0 10px; font-size: 18px; color: var(--sky); }
+  .toc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 18px; }
+  .toc a { color: #e2e8f0; text-decoration: none; font-size: 14px; padding: 4px 8px; border-radius: 6px; display: block; }
+  .toc a:hover { background: var(--surface); color: var(--sky); }
+  section.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 26px;
+    margin-bottom: 22px;
+    page-break-inside: avoid;
+  }
+  section.card h2 {
+    margin: 0 0 12px;
+    font-size: 21px;
+    color: var(--sky);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+  }
+  section.card h3 { margin: 18px 0 8px; font-size: 16.5px; color: #f8fafc; }
+  .shot {
+    margin: 14px 0 18px;
+    background: #070c18;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+  }
+  .shot img { max-width: 100%; height: auto; border-radius: 8px; display: block; margin: 0 auto; }
+  .shot .cap { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  .two-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid var(--border); padding: 9px 12px; text-align: right; vertical-align: top; }
+  th { background: var(--surface); color: var(--sky); font-weight: 700; }
+  tr:nth-child(even) td { background: rgba(30,41,59,0.35); }
+  .tip {
+    background: rgba(14,165,233,0.12);
+    border-right: 4px solid var(--blue);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 12px 0;
+    color: #e0f2fe;
+  }
+  .warn {
+    background: rgba(245,158,11,0.12);
+    border-right: 4px solid var(--amber);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 12px 0;
+    color: #fef3c7;
+  }
+  .pill-live { background: #dc2626; color: #fff; padding: 2px 8px; border-radius: 5px; font-weight: 700; font-size: 12.5px; }
+  .pill-prv { background: #16a34a; color: #fff; padding: 2px 8px; border-radius: 5px; font-weight: 700; font-size: 12.5px; }
+  .pill-ctl { background: #0284c7; color: #fff; padding: 2px 8px; border-radius: 5px; font-weight: 700; font-size: 12.5px; }
+  code { background: #0b1120; color: #fde68a; padding: 2px 6px; border-radius: 5px; font-family: Consolas, monospace; font-size: 13px; direction: ltr; display: inline-block; }
+  ul, ol { padding-right: 22px; margin: 6px 0 12px; }
+  li { margin-bottom: 6px; }
+  footer {
+    text-align: center;
+    padding: 22px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer strong { color: #c4b5fd; }
+  @media print {
+    body { background: #fff; color: #111; }
+    .toolbar { display: none; }
+    .hero, section.card, .toc { background: #fff; border-color: #cbd5e1; color: #111; box-shadow: none; }
+    .hero h1, section.card h2, section.card h3 { color: #0f172a; }
+    th { background: #f1f5f9; color: #0f172a; }
+    td, p, li { color: #1e293b; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="hero">
+    <div class="badge-row">
+      <span class="badge">الإصدار v4.3 Pro</span>
+      <span class="badge green">Windows 10 / 11 • Portable EXE</span>
+      <span class="badge purple">About Emad AlRamadhan</span>
+    </div>
+    <h1>📖 دليل المستخدم الشامل — PTZ Camera Pro Controller</h1>
+    <p>الدليل المرجعي الكامل لجميع إمكانيات وخيارات التحكم بـ 6 كاميرات PTZ، البحث التلقائي في الشبكة، الشاشتين المباشرتين (RTSP / NDI + vMix)، ألوان Tally، التتبع الذكي، مسارات الحركة الثابتة، واختصارات الكيبورد ويد Xbox بطريقة vMix.</p>
+    <div class="toolbar">
+      <a class="btn" href="../">🏠 الرئيسية — BroadcastToolsStudio</a>
+      <button class="btn secondary" onclick="window.print()">🖨 طباعة الدليل / حفظ PDF</button>
+      <a class="btn secondary" href="#autodetect">🔍 البحث التلقائي</a>
+      <a class="btn secondary" href="#dualmonitors">📺 الشاشتان المباشرتان</a>
+      <a class="btn secondary" href="#vmix">🔗 ربط vMix Tally</a>
+      <a class="btn secondary" href="#shortcuts">⌨ اختصارات vMix</a>
+    </div>
+  </div>
+
+  <div class="toc">
+    <h2>📑 فهرس أقسام الدليل</h2>
+    <div class="toc-grid">
+      <a href="#overview">1. الواجهة الرئيسية والشريط العلوي وقائمة Help</a>
+      <a href="#autodetect">2. البحث التلقائي عن الكاميرات والبورت (Auto Detect)</a>
+      <a href="#vmix">3. ربط vMix وألوان Tally وحماية الهواء</a>
+      <a href="#dualmonitors">4. الشاشتان المباشرتان (RTSP / NDI + vMix Program)</a>
+      <a href="#ptzpower">5. الحركة، الزوم والفوكس، السرعات، والطاقة الجماعية</a>
+      <a href="#tracking">6. التتبع التلقائي للشيخ (AI Auto-Tracking)</a>
+      <a href="#motion">7. مسارات الحركة السلسة بسرعة ثابتة (A → B → C)</a>
+      <a href="#presets">8. المواقع السريعة (1–12) والصور المصغّرة</a>
+      <a href="#shortcuts">9. اختصارات الكيبورد ويد Xbox (طريقة vMix)</a>
+      <a href="#layout">10. التحكم بأحجام القوالب والوضع المصغّر</a>
+      <a href="#isp">11. ضبط وتوحيد ألوان 3G-SDI والنسخ الاحتياطي</a>
+          </div>
+  </div>
+
+  <section id="overview" class="card">
+    <h2>1. الواجهة الرئيسية والشريط العلوي وقائمة Help</h2>
+    <div class="shot">
+      <img src="images/v43_01_main_dual.png" alt="الواجهة الرئيسية لبرنامج PTZ Camera Pro Controller v4.3">
+      <div class="cap">الواجهة الرئيسية في الإصدار v4.3 Pro: الشاشتان المباشرتان (كاميرا + بث vMix)، ألوان Tally، الزوم بجانب الأسهم، التتبع الذكي، وقائمة Help المستقلة في الزاوية.</div>
+    </div>
+    <table>
+      <thead><tr><th style="width:220px;">الزر / العنصر</th><th>الوظيفة وكيفية الاستخدام</th></tr></thead>
+      <tbody>
+        <tr><td><strong>شارة الحالة (<code>● متصل ON</code>)</strong></td><td>تُظهر حالة اتصال الكاميرا المختارة وحالة تشغيلها (أخضر ON / برتقالي OFF / أحمر غير متصل).</td></tr>
+        <tr><td><strong><code>🔄 تحديث</code></strong></td><td>إعادة قراءة كافة إعدادات الكاميرا النشطة وتحديث حالة اتصال جميع الكاميرات الـ 6.</td></tr>
+        <tr><td><strong><code>⚙ الإعدادات</code></strong></td><td>فتح نافذة الإعدادات الشاملة (الكاميرات والبحث التلقائي، vMix، الاختصارات، إظهار/إخفاء القوالب، والنسخ الاحتياطي).</td></tr>
+        <tr><td><strong><code>⌨ الاختصارات</code></strong></td><td>فتح مدير اختصارات الكيبورد وعصا التحكم (Xbox / USB Joystick) والقوالب المرئية مباشرة.</td></tr>
+        <tr><td><strong><code>🌐 الويب</code></strong></td><td>فتح صفحة الويب الخاصة بالكاميرا النشطة في المتصفح (لضبط مناطق التتبع أو إعدادات الشبكة و NDI).</td></tr>
+        <tr><td><strong><code>📌 فوق vMix</code></strong></td><td>تثبيت نافذة البرنامج دائماً في المقدمة (Always on Top) فوق شاشة vMix.</td></tr>
+        <tr><td><strong><code>🗗 مصغّر</code></strong></td><td>التحويل إلى الوضع المصغّر المدمج بجانب نافذة vMix.</td></tr>
+        <tr><td><strong><code>↺ الأحجام</code></strong></td><td>إعادة ضبط أحجام جميع القوالب والأعمدة إلى التوزيع الافتراضي المتوازن بضغطة واحدة.</td></tr>
+        <tr><td><strong><code>🎥 المعاينة</code></strong></td><td>إظهار أو إخفاء شاشة المعاينة الحية للكاميرا (<code>RTSP / NDI / Snapshot</code>).</td></tr>
+        <tr><td><strong><code>📺 البث vMix</code></strong></td><td>إظهار أو إخفاء الشاشة الثانية لعرض البث الحي من vMix (<code>NDI / RTSP / Auto-Live</code>).</td></tr>
+        <tr><td><strong><code>🎮 يد</code> / <code>⌨ كيبورد</code> / <code>🌐 عامة</code></strong></td><td>تفعيل يد التحكم Xbox/Joystick، تفعيل اختصارات الكيبورد، وتفعيل الاختصارات العامة التي تعمل حتى أثناء استخدام vMix.</td></tr>
+        <tr><td><strong><code>ON</code> / <code>OFF</code> / <code>↻ ريستارت</code></strong></td><td>تشغيل الكاميرا النشطة، أو وضعها في السكون (OFF)، أو عمل إعادة تشغيل كاملة (Reboot).</td></tr>
+        <tr><td><strong><code>⚡ الكل ON</code> / <code>⏻ الكل OFF</code></strong></td><td>تشغيل أو إطفاء جميع الكاميرات المتصلة (من 1 إلى 6) دفعة واحدة بالتوازي وبسرعة فائقة (~1 ثانية).</td></tr>
+        <tr><td><strong><code>Help ▾</code> (في الزاوية اليسرى)</strong></td><td>قائمة منسدلة مستقلة تضم: <strong><code>📖 User Manual</code></strong> (هذا الدليل)، <strong><code>🎬 فيديو الشرح</code></strong>، و <strong><code>ℹ About</code></strong> (معلومات البرنامج و <strong>BroadcastToolsStudio — Emad AlRamadhan</strong>).</td></tr>
+      </tbody>
+    </table>
+    <div class="shot" style="max-width:560px; margin: 16px auto 0;">
+      <img src="images/v43_10_about.png" alt="نافذة About">
+      <div class="cap">نافذة About من قائمة Help ▾ — تعرض اسم البرنامج والإصدار والمميزات وبطاقة About Emad AlRamadhan.</div>
+    </div>
+  </section>
+
+  <section id="autodetect" class="card">
+    <h2>2. البحث التلقائي عن الكاميرات والبورت الصحيح (Auto Detect)</h2>
+    <div class="shot">
+      <img src="images/v43_05_settings_autodetect.png" alt="البحث التلقائي عن الكاميرات وإعدادات الـ 6 كاميرات">
+      <div class="cap">تبويب الكاميرات (1–6): البحث التلقائي عن الكاميرات والبورت الصحيح، فحص الاتصال، إعادة تشغيل كل كاميرا، وجلب أرقام مداخل vMix.</div>
+    </div>
+    <ol>
+      <li>افتح <strong><code>⚙ الإعدادات</code></strong> ← تبويب <strong><code>📷 الكاميرات (1–6)</code></strong>.</li>
+      <li>اضغط الزر الأخضر <strong><code>🔍 بحث تلقائي عن الكاميرات والبورت (Auto Detect)</code></strong>.</li>
+      <li>يقوم البرنامج بمسح الشبكة المحلية عبر <strong>ONVIF WS-Discovery</strong> وبمسح متوازٍ لجميع العناوين مع اختبار بورتات VISCA القياسية (<code>5678</code>, <code>1259</code>, <code>52381</code>, <code>2000</code>, <code>5679</code>) والتحقق برد VISCA حقيقي وقراءة موديل الكاميرا (مثل <code>BXB UAC-801</code>).</li>
+      <li>اضغط <strong><code>✔ تعبئة الكاميرات المكتشفة تلقائياً (1–6)</code></strong> لملء العناوين والبورتات فوراً، أو اختر كاميرا محددة وعينها لخانة معينة عبر <strong><code>↳ تعيين</code></strong>.</li>
+      <li>يمكنك أيضاً مزامنة ساعة وتاريخ جميع الكاميرات مع وقت Windows 11 عبر زر <strong><code>🕒 مزامنة وقت وتاريخ كل الكاميرات</code></strong>.</li>
+    </ol>
+  </section>
+
+  <section id="vmix" class="card">
+    <h2>3. ربط vMix وألوان Tally (LIVE / PREVIEW) وحماية الهواء</h2>
+    <div class="shot">
+      <img src="images/v43_06_settings_vmix.png" alt="إعدادات ربط vMix">
+      <div class="cap">إعدادات الربط المباشر مع vMix ومؤشر الهواء Tally وحماية الكاميرا التي على الهواء.</div>
+    </div>
+    <ul>
+      <li>تأكد في برنامج vMix من تفعيل <code>Settings → Web Controller</code> على المنفذ <code>8088</code>.</li>
+      <li>أدخل رابط vMix API (مثل <code>http://192.168.1.100:8088/api</code>) واضغط <strong><code>فحص اتصال vMix</code></strong>.</li>
+      <li>في تبويب <strong>الكاميرات (1–6)</strong> اضغط <strong><code>🔄 جلب أرقام مداخل vMix الحقيقية</code></strong> لتظهر لك جميع المداخل وأرقامها (مثل DeckLink Quad 1, 2, 3, 4)، ثم ضع لكل كاميرا رقم مدخلها الصحيح وضع <code>0</code> للكاميرات غير المرتبطة بـ vMix.</li>
+      <li>دلالة الألوان: <span class="pill-live">🔴 LIVE أحمر — على الهواء</span> &nbsp; <span class="pill-prv">🟢 PREVIEW أخضر — معاينة</span> &nbsp; <span class="pill-ctl">🔵 أزرق — تحكم حالي</span>.</li>
+      <li><strong>النقر بالزر الأيمن</strong> على أي زر كاميرا في الشريط العلوي يرسلها فوراً إلى المعاينة (Preview) داخل vMix.</li>
+      <li>خيار <strong><code>🛡 حماية الكاميرا على الهواء</code></strong> يحذّرك قبل تحريك كاميرا حمراء عبر Preset أو مسار حركة.</li>
+    </ul>
+  </section>
+
+  <section id="dualmonitors" class="card">
+    <h2>4. الشاشتان المباشرتان (معاينة الكاميرا + شاشة البث الحي من vMix)</h2>
+    <p>يمكنك عرض <strong>شاشتين فوق بعضهما</strong> في عمود مستقل يمين أو يسار البرنامج مع فاصل سحب أفقي لتعديل الحجم بينهما وفاصل سحب عمودي لتوسيعهما كما تشاء:</p>
+    <h3>أولاً: شاشة معاينة الكاميرا (الأعلى — <code>🎥 المعاينة الحية للكاميرا</code>)</h3>
+    <ul>
+      <li><strong><code>RTSP</code> (الأسرع والأكثر سلاسة — 25 إلى 30 إطار/ثانية):</strong> يعمل مباشرةً عبر محرك VLC المثبت على جهازك مع خيار التبديل بين <code>stream2 (سريع)</code> و <code>stream1 (HD)</code>.</li>
+      <li><strong><code>NDI</code>:</strong> اكتشاف مصادر NDI عبر <code>🔍 بحث NDI</code> واستقبالها مباشرة.</li>
+      <li><strong><code>Snapshot</code>:</strong> وضع احتياطي سريع (~8 إطارات/ثانية) يعمل بدون VLC أو NDI.</li>
+      <li>أزرار الموضع السريع: <strong><code>🖥 شاشتين (+ vMix)</code></strong> (لتفعيل الشاشتين معاً فوراً)، <strong><code>◧ يمين</code></strong>، <strong><code>◨ يسار</code></strong>، <strong><code>▣ مدمج</code></strong>، و <strong><code>⧉ نافذة</code></strong> (نافذة مستقلة كاملة).</li>
+    </ul>
+    <h3>ثانياً: شاشة البث الرئيسي من vMix (الأسفل — <code>📺 الشاشة الرئيسية للبث الحي vMix</code>)</h3>
+    <ul>
+      <li><strong><code>NDI (vMix)</code>:</strong> عرض المخرج الرئيسي الكامل لـ vMix (شاملاً الشعارات والمكساج) بجودة وسلاسة عالية.</li>
+      <li><strong><code>RTSP / URL</code>:</strong> تشغيل أي رابط بث مباشر (RTSP / SRT).</li>
+      <li><strong><code>🔴 تلقائي (LIVE)</code>:</strong> يعرض تلقائياً بث RTSP السلس للكاميرا الموجودة حالياً على الهواء في vMix — يعمل فوراً حتى بدون تثبيت NDI!</li>
+      <li>اضغط <strong><code>⧉ نافذة منفصلة</code></strong> لنقل شاشة البث الرئيسي vMix إلى شاشة ثانية أو تكبيرها ملء الشاشة.</li>
+    </ul>
+    <div class="tip">
+      <strong>💡 لتفعيل NDI على جهاز التحكم خلال 10 ثوانٍ (بدون إنترنت):</strong> انسخ ملف <code>Processing.NDI.Lib.x64.dll</code> من جهاز vMix من المسار <code>C:\Program Files (x86)\vMix\ndi\</code> وضعه بجانب ملف <code>PTZController_Portable.exe</code> (أو ثبّت حزمة <strong>NDI Tools</strong> المجانية)، وفعّل <code>Settings → Outputs / NDI</code> في vMix ثم اضغط <strong><code>🔍 بحث NDI</code></strong>.
+    </div>
+  </section>
+
+  <section id="ptzpower" class="card">
+    <h2>5. التحكم بالحركة والزوم والفوكس والسرعات والطاقة الجماعية</h2>
+    <ul>
+      <li><strong>لوحة الحركة والزوم والفوكس المدمجة:</strong> أسهم بـ 8 اتجاهات مع زر <code>⌂ Home</code> في المنتصف، وبجانبها مباشرة أزرار <code>🔍 تقريب (Zoom +)</code> و <code>🔎 تبعيد (Zoom -)</code> وأزرار التركيز (<code>AF تلقائي</code> / <code>MF يدوي</code> / <code>⚡ فوري</code> / <code>Near</code> / <code>Far</code>) وزر الطوارئ <code>■ إيقاف فوري (STOP)</code>.</li>
+      <li><strong>قالب السرعات (Speeds):</strong> 3 أزرار سرعة جاهزة (<code>🐢 هواء بطيء</code> للبث المباشر، <code>🚶 متوسط</code>، <code>⚡ معاينة سريع</code>) مع 4 منزلقات مستقلة لـ <code>Pan</code> و <code>Tilt</code> و <code>Zoom</code> و <code>Preset Speed</code>.</li>
+      <li><strong>التشغيل والإطفاء الجماعي:</strong> زرا <code>⚡ الكل ON</code> و <code>⏻ الكل OFF</code> يرسلان أمر الطاقة بالتوازي وباتصال مباشر لكل كاميرا مع إعادة محاولة تلقائية دون تأخير، وزر <code>↻ ريستارت</code> يعيد تشغيل الكاميرا عن بُعد عبر ONVIF/VISCA.</li>
+    </ul>
+  </section>
+
+  <section id="tracking" class="card">
+    <h2>6. التتبع التلقائي للشيخ (AI Auto-Tracking)</h2>
+    <ul>
+      <li>تتغير ألوان الأزرار تلقائياً حسب حالة التتبع الحقيقية: يضيء <strong><code>✔ التتبع يعمل (ON)</code></strong> بالأخضر عند التشغيل، ويضيء <strong><code>■ التتبع متوقف (OFF)</code></strong> بالأحمر عند الإيقاف.</li>
+      <li><strong><code>👤 شخص واحد (الشيخ)</code>:</strong> مثالي لمتابعة الخطيب على المنبر وتجاهل حركة الآخرين.</li>
+      <li><strong><code>👥 تأطير تلقائي</code>:</strong> يوسّع أو يضيّق الإطار تلقائياً حسب وجود الأشخاص.</li>
+      <li><strong><code>◀ يسار</code> / <code>🔒 تثبيت الهدف</code> / <code>يمين ▶</code>:</strong> لتغيير الشخص المتابع أو قفل الهدف الحالي.</li>
+    </ul>
+  </section>
+
+  <section id="motion" class="card">
+    <h2>7. مسارات الحركة السلسة بسرعة ثابتة (A → B → C)</h2>
+    <div class="shot">
+      <img src="images/v43_04_motion_editor.png" alt="محرر مسار الحركة الثابتة">
+      <div class="cap">محرر مسار الحركة الثابتة المطور: توجيه الكاميرا، تسجيل النقاط وترتيبها، ضبط السرعة الثابتة، مؤشر الحالة الفوري، والتجربة الحية.</div>
+    </div>
+    <ol>
+      <li>انقر <strong>بزر الفأرة الأيمن</strong> على أي مسار من المسارات الـ 6 (أو اضغط <code>✎ تسجيل/تعديل</code> ثم المسار).</li>
+      <li>وجّه الكاميرا بالأسهم والزوم لنقطة البداية واضغط <strong><code>📍 تسجيل الموضع الحالي كنقطة جديدة</code></strong> (نقطة A)، ثم كرر لنقطة النهاية (B) أو أكثر.</li>
+      <li>اضبط السرعة الثابتة لـ <code>Pan</code> و <code>Tilt</code> و <code>Zoom</code> ومدة التوقف، وفعّل <strong><code>تكرار ذهاب وإياب (Ping-Pong Loop)</code></strong> إن رغبت.</li>
+      <li>جرّب المسار عبر <strong><code>▶ تجربة المسار</code></strong> وأوقفه بـ <strong><code>■ إيقاف التجربة</code></strong> ثم اضغط <strong><code>✔ حفظ المسار</code></strong>.</li>
+      <li>أثناء التشغيل في الشاشة الرئيسية، يضيء المسار النشط بـ <strong>الأخضر الساطع</strong> وتتحول الشارة إلى <code>● يعمل الآن</code> ويضيء زر <code>■ إيقاف</code> بالأحمر.</li>
+    </ol>
+  </section>
+
+  <section id="presets" class="card">
+    <h2>8. المواقع المحفوظة السريعة (1–12) والصور المصغّرة</h2>
+    <ul>
+      <li>لكل كاميرا 12 موقعاً سريعاً مستقلاً مع 4 أوضاع: <strong><code>استدعاء</code></strong>، <strong><code>حفظ موضع</code></strong>، <strong><code>تسمية</code></strong>، و <strong><code>مسح</code></strong>.</li>
+      <li>عند الحفظ في وضع <code>حفظ موضع</code> تُلتقط تلقائياً <strong>صورة مصغّرة للزاوية</strong> وتُعرض كخلفية على الزر لتعرف كل لقطة بعينك فوراً.</li>
+      <li>النقر بزر الفأرة الأيمن على أي موقع يفتح نافذة التسمية السريعة فوراً.</li>
+    </ul>
+  </section>
+
+  <section id="shortcuts" class="card">
+    <h2>9. اختصارات الكيبورد ويد التحكم Xbox/Joystick (طريقة vMix)</h2>
+    <div class="shot">
+      <img src="images/v43_07_shortcuts.png" alt="مدير اختصارات الكيبورد وعصا التحكم">
+      <div class="cap">مدير الاختصارات بأسلوب vMix: تصفية الكيبورد ويد التحكم، إضافة، تعديل، نسخ، حذف، التقاط الزر التلقائي، واستيراد/تصدير.</div>
+    </div>
+    <div class="two-shots">
+      <div class="shot">
+        <img src="images/v43_08_templates_xbox.png" alt="قالب يد التحكم Xbox">
+        <div class="cap">القالب المرئي ليد Xbox Controller مع أرقام خضراء لكل زر وعصا.</div>
+      </div>
+      <div class="shot">
+        <img src="images/v43_09_templates_keyboard.png" alt="قالب لوحة المفاتيح">
+        <div class="cap">القالب المرئي للوحة المفاتيح (Default &amp; vMix Numpad) مع تطبيق بضغطة واحدة.</div>
+      </div>
+    </div>
+    <ul>
+      <li>لإعادة ضبط أي مفتاح أو زر في يد التحكم: افتح <strong><code>⌨ الاختصارات</code></strong> ← اختر الاختصار واضغط <strong><code>✎ تعديل</code></strong> (أو <strong><code>➕ إضافة</code></strong>) ← اضغط <strong><code>🎯 التقط الزر (Find)</code></strong> ثم اضغط المفتاح أو زر/عصا يد Xbox ليتم تسجيله فوراً.</li>
+      <li>لتشغيل اختصارات الكيبورد حتى أثناء استخدام vMix، فعّل خيار <strong><code>🌐 اختصار عام</code></strong> في الاختصار وفعّل مربع <strong><code>🌐 عامة</code></strong> في الشريط العلوي.</li>
+    </ul>
+  </section>
+
+  <section id="layout" class="card">
+    <h2>10. التحكم بأحجام كل قالب والوضع المصغّر</h2>
+    <div class="shot" style="max-width:520px; margin:12px auto;">
+      <img src="images/v43_03_mini_mode.png" alt="الوضع المصغّر">
+      <div class="cap">الوضع المصغّر (Mini Mode) للعمل بسلاسة فوق أو بجانب نافذة vMix.</div>
+    </div>
+    <ul>
+      <li>في عنوان كل قالب (بطاقة) توجد أزرار <strong><code>−</code></strong> (تصغير)، <strong><code>+</code></strong> (تكبير)، و <strong><code>▾ / ▸</code></strong> (طيّ/فتح)، بالإضافة لمقبض سحب سفلي لكل قالب وفواصل أعمدة قابلة للسحب.</li>
+      <li>يحفظ البرنامج أبعاد النوافذ وجميع القوالب تلقائياً، ويمكنك استعادة الوضع الافتراضي بضغطة زر عبر <strong><code>↺ الأحجام</code></strong>.</li>
+    </ul>
+  </section>
+
+  <section id="isp" class="card">
+    <h2>11. ضبط وتوحيد ألوان مخرج 3G-SDI (ISP) والنسخ الاحتياطي</h2>
+    <div class="shot">
+      <img src="images/v43_02_full_isp.png" alt="وضع المهندس الكامل وتعديل الألوان">
+      <div class="cap">وضع المهندس الكامل: عمود تعديل الألوان (ISP / توازن الأبيض / التعريض ومنع الوميض 50Hz) وسجل أوامر VISCA.</div>
+    </div>
+    <ul>
+      <li>من <strong><code>⚙ الإعدادات ← 👁 إظهار / إخفاء القوالب</code></strong> يمكنك إخفاء عمود الألوان أثناء البث (<strong>وضع البث البسيط</strong>) واستخراجه وقت الحاجة فقط (<strong>وضع المهندس الكامل</strong>).</li>
+      <li>اضبط السطوع، التباين، التشبع، الحدة، <code>3D NR</code>، سقف الكسب، توازن الأبيض (مع معايرة <code>One-Push</code> لإنارة LED)، ومانع الوميض <code>50Hz</code>.</li>
+      <li>استخدم <strong><code>📋 نسخ ألوان الكاميرا النشطة إلى كل الكاميرات المتصلة</code></strong> لتوحيد شكل الصورة عبر جميع الكاميرات في vMix، وتبويب <strong><code>💾 نسخ احتياطي وأدوات</code></strong> لتصدير/استيراد ملف <code>JSON</code> الشامل.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <strong>PTZ Camera Pro Controller v4.3 Pro</strong> &nbsp;•&nbsp; <strong>BroadcastToolsStudio — Emad AlRamadhan</strong><br>
+    ملف التشغيل المحمول: <code>PTZController_Portable.exe</code> &nbsp;•&nbsp; Windows 11 Broadcast Studio Edition
+  </footer>
+
+</div>
+</body>
+</html>
