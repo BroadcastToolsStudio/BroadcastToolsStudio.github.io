@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>دليل المستخدم الشامل — PTZ Camera Pro Controller v4.3.2 Pro</title>
+<title>دليل المستخدم الشامل — PTZ Camera Pro Controller v4.3.3 Pro</title>
 <link rel="icon" type="image/png" href="../assets/logo.png">
 <style>
   :root {
@@ -155,7 +155,7 @@
 
   <div class="hero">
     <div class="badge-row">
-      <span class="badge">الإصدار v4.3.2 Pro</span>
+      <span class="badge">الإصدار v4.3.3 Pro</span>
       <span class="badge green">Windows 10 / 11 • Portable EXE</span>
       <span class="badge purple">BroadcastToolsStudio</span>
     </div>
@@ -163,6 +163,7 @@
     <p>الدليل المرجعي الكامل لجميع إمكانيات وخيارات التحكم بـ 6 كاميرات PTZ، البحث التلقائي في الشبكة، الشاشتين المباشرتين (RTSP / NDI + vMix)، ألوان Tally، التتبع الذكي، مسارات الحركة الثابتة، واختصارات الكيبورد ويد Xbox بطريقة vMix.</p>
     <div class="toolbar">
       <a class="btn" href="../">🏠 الرئيسية — BroadcastToolsStudio</a>
+      <a class="btn" style="background:#7c3aed;" href="UserManual_EN.html">🌐 English Manual</a>
       <button class="btn secondary" onclick="window.print()">🖨 طباعة الدليل / حفظ PDF</button>
       <a class="btn secondary" href="#autodetect">🔍 البحث التلقائي</a>
       <a class="btn secondary" href="#dualmonitors">📺 الشاشتان المباشرتان</a>
@@ -192,25 +193,23 @@
     <h2>1. الواجهة الرئيسية والشريط العلوي وقائمة Help</h2>
     <div class="shot">
       <img src="images/v43_01_main_dual.png" alt="الواجهة الرئيسية لبرنامج PTZ Camera Pro Controller v4.3">
-      <div class="cap">الواجهة الرئيسية في الإصدار v4.3 Pro: الشاشتان المباشرتان (كاميرا + بث vMix)، ألوان Tally، الزوم بجانب الأسهم، التتبع الذكي، وقائمة Help المستقلة في الزاوية.</div>
+      <div class="cap">الواجهة الرئيسية في الإصدار v4.3.3 Pro: الشريط العلوي المنظّم في مجموعات، مؤشر Ping، الشاشتان المباشرتان (كاميرا + بث vMix)، ألوان Tally، الزوم بجانب الأسهم، التتبع الذكي، و5 أوضاع للمواقع السريعة.</div>
     </div>
     <table>
       <thead><tr><th style="width:220px;">الزر / العنصر</th><th>الوظيفة وكيفية الاستخدام</th></tr></thead>
       <tbody>
-        <tr><td><strong>شارة الحالة (<code>● متصل ON</code>)</strong></td><td>تُظهر حالة اتصال الكاميرا المختارة وحالة تشغيلها (أخضر ON / برتقالي OFF / أحمر غير متصل).</td></tr>
+        <tr><td><strong>شارة الحالة (<code>● متصل ON</code>) + <code>📶 Ping ms</code></strong></td><td>تُظهر حالة اتصال الكاميرا المختارة وسرعة استجابة الشبكة بالملي ثانية (أخضر: ممتاز &lt;40ms / برتقالي: متوسط / أحمر: بطيء).</td></tr>
         <tr><td><strong><code>🔄 تحديث</code></strong></td><td>إعادة قراءة كافة إعدادات الكاميرا النشطة وتحديث حالة اتصال جميع الكاميرات الـ 6.</td></tr>
-        <tr><td><strong><code>⚙ الإعدادات</code></strong></td><td>فتح نافذة الإعدادات الشاملة (الكاميرات والبحث التلقائي، vMix، الاختصارات، إظهار/إخفاء القوالب، والنسخ الاحتياطي).</td></tr>
+        <tr><td><strong><code>⚙ الإعدادات</code></strong></td><td>فتح نافذة الإعدادات الشاملة (الكاميرات والبحث التلقائي، vMix ولمبة Tally الفعلية، الاختصارات، إظهار/إخفاء القوالب وزر الويب وخيار التثبيت فوق vMix، والنسخ الاحتياطي).</td></tr>
+        <tr><td><strong><code>🧠 AI ألوان</code></strong></td><td>فتح نافذة الذكاء الاصطناعي المحلي لضبط الألوان والإضاءة تلقائياً ومطابقة ألوان جميع الكاميرات بأمان بين الموديلات المختلفة.</td></tr>
         <tr><td><strong><code>⌨ الاختصارات</code></strong></td><td>فتح مدير اختصارات الكيبورد وعصا التحكم (Xbox / USB Joystick) والقوالب المرئية مباشرة.</td></tr>
-        <tr><td><strong><code>🌐 الويب</code></strong></td><td>فتح صفحة الويب الخاصة بالكاميرا النشطة في المتصفح (لضبط مناطق التتبع أو إعدادات الشبكة و NDI).</td></tr>
-        <tr><td><strong><code>📌 فوق vMix</code></strong></td><td>تثبيت نافذة البرنامج دائماً في المقدمة (Always on Top) فوق شاشة vMix.</td></tr>
-        <tr><td><strong><code>🗗 مصغّر</code></strong></td><td>التحويل إلى الوضع المصغّر المدمج بجانب نافذة vMix.</td></tr>
-        <tr><td><strong><code>↺ الأحجام</code></strong></td><td>إعادة ضبط أحجام جميع القوالب والأعمدة إلى التوزيع الافتراضي المتوازن بضغطة واحدة.</td></tr>
-        <tr><td><strong><code>🎥 المعاينة</code></strong></td><td>إظهار أو إخفاء شاشة المعاينة الحية للكاميرا (<code>RTSP / NDI / Snapshot</code>).</td></tr>
-        <tr><td><strong><code>📺 البث vMix</code></strong></td><td>إظهار أو إخفاء الشاشة الثانية لعرض البث الحي من vMix (<code>NDI / RTSP / Auto-Live</code>).</td></tr>
-        <tr><td><strong><code>🎮 يد</code> / <code>⌨ كيبورد</code> / <code>🌐 عامة</code></strong></td><td>تفعيل يد التحكم Xbox/Joystick، تفعيل اختصارات الكيبورد، وتفعيل الاختصارات العامة التي تعمل حتى أثناء استخدام vMix.</td></tr>
+        <tr><td><strong><code>🌐 الويب</code> (اختياري)</strong></td><td>مخفي افتراضياً لتبسيط الواجهة — ويمكن إظهاره عند الحاجة من <code>⚙ الإعدادات ← القوالب والعرض</code> لفتح صفحة الويب الخاصة بالكاميرا النشطة.</td></tr>
+        <tr><td><strong><code>🎥 المعاينة</code> / <code>📺 البث vMix</code></strong></td><td>إظهار أو إخفاء شاشة المعاينة الحية للكاميرا (<code>RTSP / NDI / Snapshot</code>) وشاشة البث الرئيسي من vMix (<code>NDI / RTSP / Auto-Live</code>).</td></tr>
+        <tr><td><strong><code>🗗 مصغّر</code> / <code>↺ الأحجام</code></strong></td><td>التحويل للوضع المصغّر أو إعادة ضبط أحجام جميع القوالب والأعمدة إلى التوزيع الافتراضي المتوازن بضغطة واحدة.</td></tr>
+        <tr><td><strong><code>🎮 يد</code> / <code>⌨ كيبورد</code> / <code>🌐 اختصارات عامة</code></strong></td><td>تفعيل يد التحكم Xbox/Joystick، تفعيل اختصارات الكيبورد، وتفعيل <strong>الاختصارات العامة (Global Hotkeys)</strong> التي تعمل حتى أثناء العمل داخل vMix أو أي نافذة أخرى.</td></tr>
         <tr><td><strong><code>ON</code> / <code>OFF</code> / <code>↻ ريستارت</code></strong></td><td>تشغيل الكاميرا النشطة، أو وضعها في السكون (OFF)، أو عمل إعادة تشغيل كاملة (Reboot).</td></tr>
-        <tr><td><strong><code>⚡ الكل ON</code> / <code>⏻ الكل OFF</code></strong></td><td>تشغيل أو إطفاء جميع الكاميرات المتصلة (من 1 إلى 6) دفعة واحدة بالتوازي وبسرعة فائقة (~1 ثانية).</td></tr>
-        <tr><td><strong><code>Help ▾</code> (في الزاوية اليسرى)</strong></td><td>قائمة منسدلة مستقلة تضم: <strong><code>📖 User Manual</code></strong> (هذا الدليل)، <strong><code>🔄 التحقق من التحديثات</code></strong>، <strong><code>🌐 الموقع الرسمي</code></strong>، و <strong><code>💬 الدعم والآراء / الإبلاغ عن مشكلة</code></strong>.</td></tr>
+        <tr><td><strong><code>⚡ الكل ON</code> / <code>⏻ الكل OFF</code></strong></td><td>تشغيل أو إطفاء جميع الكاميرات المتصلة (من 1 إلى 6) دفعة واحدة بالتوازي وبسرعة فائقة (مع رسالة تأكيد للأمان).</td></tr>
+        <tr><td><strong><code>Help ▾</code> + التحديث التلقائي</strong></td><td>قائمة منسدلة تضم دليل المستخدم والتحقق اليدوي من التحديثات والدعم. كما يفحص البرنامج التحديثات <strong>تلقائياً بصمت عند التشغيل</strong> ويعرض شريطاً علوياً أنيقاً عند صدور إصدار جديد.</td></tr>
       </tbody>
     </table>
   </section>
@@ -242,6 +241,7 @@
       <li>في تبويب <strong>الكاميرات (1–6)</strong> اضغط <strong><code>🔄 جلب أرقام مداخل vMix الحقيقية</code></strong> لتظهر لك جميع المداخل وأرقامها (مثل DeckLink Quad 1, 2, 3, 4)، ثم ضع لكل كاميرا رقم مدخلها الصحيح وضع <code>0</code> للكاميرات غير المرتبطة بـ vMix.</li>
       <li>دلالة الألوان: <span class="pill-live">🔴 LIVE أحمر — على الهواء</span> &nbsp; <span class="pill-prv">🟢 PREVIEW أخضر — معاينة</span> &nbsp; <span class="pill-ctl">🔵 أزرق — تحكم حالي</span>.</li>
       <li><strong>النقر بالزر الأيمن</strong> على أي زر كاميرا في الشريط العلوي يرسلها فوراً إلى المعاينة (Preview) داخل vMix.</li>
+      <li>خيار <strong><code>🔴🟢 مزامنة لمبة Tally الفعلية (Hardware Tally LED)</code></strong> (جديد في v4.3.3): يُشعل اللمبة المادية الموجودة على جسم الكاميرا نفسها بالأحمر عند البث (LIVE) والأخضر عند المعاينة (PREVIEW) ليراها الخطيب والمصور داخل القاعة.</li>
       <li>خيار <strong><code>🛡 حماية الكاميرا على الهواء</code></strong> يحذّرك قبل تحريك كاميرا حمراء عبر Preset أو مسار حركة.</li>
     </ul>
   </section>
@@ -309,11 +309,11 @@
   </section>
 
   <section id="presets" class="card">
-    <h2>8. المواقع المحفوظة السريعة (1–12) والصور المصغّرة</h2>
+    <h2>8. المواقع المحفوظة السريعة (1–12) والصور المصغّرة المخصصة</h2>
     <ul>
-      <li>لكل كاميرا 12 موقعاً سريعاً مستقلاً مع 4 أوضاع: <strong><code>استدعاء</code></strong>، <strong><code>حفظ موضع</code></strong>، <strong><code>تسمية</code></strong>، و <strong><code>مسح</code></strong>.</li>
-      <li>عند الحفظ في وضع <code>حفظ موضع</code> تُلتقط تلقائياً <strong>صورة مصغّرة للزاوية</strong> وتُعرض كخلفية على الزر لتعرف كل لقطة بعينك فوراً.</li>
-      <li>النقر بزر الفأرة الأيمن على أي موقع يفتح نافذة التسمية السريعة فوراً.</li>
+      <li>لكل كاميرا 12 موقعاً سريعاً مستقلاً مع 5 أوضاع: <strong><code>استدعاء</code></strong>، <strong><code>حفظ موضع</code></strong>، <strong><code>📷 صورة</code></strong>، <strong><code>تسمية</code></strong>، و <strong><code>مسح</code></strong>.</li>
+      <li>تظهر الصور المصغّرة بوضوح عالٍ مع تدرّج سفلي أنيق للرقم والاسم، وعند <strong>تمرير الماوس</strong> على أي موضع تظهر <strong>معاينة كبيرة (300×170)</strong> للزاوية.</li>
+      <li>يمكنك في أي وقت عبر زر <strong><code>📷 صورة</code></strong> أو <strong>النقر بزر الفأرة الأيمن</strong> على أي رقم: <strong>التقاط صورة مصغّرة جديدة من الكاميرا الآن</strong>، أو <strong>رفع صورة من جهازك (<code>.jpg / .png</code>)</strong>، أو حذف الصورة فقط دون حذف الموضع من الكاميرا.</li>
     </ul>
   </section>
 
@@ -335,7 +335,7 @@
     </div>
     <ul>
       <li>لإعادة ضبط أي مفتاح أو زر في يد التحكم: افتح <strong><code>⌨ الاختصارات</code></strong> ← اختر الاختصار واضغط <strong><code>✎ تعديل</code></strong> (أو <strong><code>➕ إضافة</code></strong>) ← اضغط <strong><code>🎯 التقط الزر (Find)</code></strong> ثم اضغط المفتاح أو زر/عصا يد Xbox ليتم تسجيله فوراً.</li>
-      <li>لتشغيل اختصارات الكيبورد حتى أثناء استخدام vMix، فعّل خيار <strong><code>🌐 اختصار عام</code></strong> في الاختصار وفعّل مربع <strong><code>🌐 عامة</code></strong> في الشريط العلوي.</li>
+      <li>لتشغيل اختصارات الكيبورد حتى أثناء استخدام vMix، فعّل خيار <strong><code>🌐 اختصار عام</code></strong> في الاختصار وفعّل مربع <strong><code>🌐 اختصارات عامة</code></strong> في الشريط العلوي.</li>
     </ul>
   </section>
 
@@ -363,13 +363,13 @@
     </div>
     <ul>
       <li><strong>🧠 زر <code>AI ألوان</code> في الشريط العلوي:</strong> يحلل بكسلات الصورة الحية محلياً (السطوع، الظلال، المناطق المحروقة، توازن RGB، التشبع، والضجيج) ويضبط الكاميرا تلقائياً بحلقة تصحيح تكرارية مع <strong>معاينة قبل/بعد</strong> وزر <strong><code>↺ تراجع واستعادة الأصلي</code></strong>.</li>
-      <li><strong>🎯 مطابقة ألوان الكاميرات تلقائياً (AI Multi-Camera Match):</strong> اختر كاميرا مرجعية صورتها ممتازة (مثلاً كاميرا 1) ليقوم المحرك بتحليل وضبط سطوع وألوان الكاميرات الأخرى (2–6) تلقائياً لتتطابق معها في vMix.</li>
-      <li><strong>لوحة ISP الكاملة (قابلة للإخفاء والإظهار من الإعدادات):</strong> تضم الآن <code>Red/Blue Gain Tuning (-10..+10)</code> (تعمل حتى مع Auto WB)، <code>حرارة اللون بالكلفن (2500K–8000K)</code>، <code>حساسية AWB (High/Normal/Low)</code>، <code>المدى الديناميكي DRC (0–8)</code>، <code>Gamma (0–4)</code>، <code>AE Brightness</code>، وضع <code>أبيض وأسود B&amp;W</code>، ومانع الوميض <code>50Hz</code> مع أزرار <code>↺ افتراضي</code> لكل قسم وتصدير/استيراد <code>JSON</code> شامل.</li>
+      <li><strong>🎯 مطابقة ألوان الكاميرات تلقائياً (AI Multi-Camera Match):</strong> اختر كاميرا مرجعية صورتها ممتازة ليقوم المحرك بتحليل وضبط سطوع وألوان الكاميرات الأخرى (2–6) تلقائياً — مع <strong>معايرة آمنة بين الموديلات المختلفة</strong> تحترم نطاق ألوان كل كاميرا على حدة.</li>
+      <li><strong>لوحة ISP الكاملة (قابلة للإخفاء والإظهار من الإعدادات):</strong> تضم الآن <code>2D NR (0–5)</code>، <code>3D NR (0–8)</code>، <code>تصحيح انحناء العدسة LDC (0–10)</code>، <code>❄ تجميد الصورة أثناء انتقال المواقع (Preset Freeze)</code>، <code>Red/Blue Gain Tuning (-10..+10)</code>، <code>حرارة اللون بالكلفن (2500K–8000K)</code>، <code>حساسية AWB</code>، <code>DRC (0–8)</code>، <code>Gamma (0–4)</code>، <code>AE Brightness</code>، وضع <code>B&amp;W</code>، ومانع الوميض <code>50Hz/60Hz</code> (عبر VISCA مع بديل CGI تلقائي) وأزرار <code>↺ افتراضي</code> لكل قسم.</li>
     </ul>
   </section>
 
   <footer>
-    <strong>PTZ Camera Pro Controller v4.3.2 Pro</strong> &nbsp;•&nbsp; <strong>BroadcastToolsStudio</strong><br>
+    <strong>PTZ Camera Pro Controller v4.3.3 Pro</strong> &nbsp;•&nbsp; <strong>BroadcastToolsStudio</strong><br>
     ملف التشغيل المحمول: <code>PTZController_Portable.exe</code> &nbsp;•&nbsp; Windows 11 Broadcast Studio Edition
   </footer>
 

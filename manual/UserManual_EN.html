@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete User Manual — PTZ Camera Pro Controller</title>
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<style>
+  :root {
+    --bg: #0b1120; --card: #141e33; --surface: #1e293b; --border: #2e3d55;
+    --text: #f1f5f9; --muted: #94a3b8; --blue: #0ea5e9; --sky: #38bdf8;
+    --green: #22c55e; --red: #ef4444; --purple: #8b5cf6; --amber: #f59e0b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: "Segoe UI", Tahoma, Arial, sans-serif; line-height: 1.72; font-size: 15px; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 26px 20px 64px; }
+  .hero { background: linear-gradient(135deg, #0f1b36 0%, #172554 55%, #1e1b4b 100%); border: 1.5px solid var(--blue); border-radius: 18px; padding: 30px 32px; margin-bottom: 24px; box-shadow: 0 18px 40px rgba(0,0,0,0.45); }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 700; background: rgba(14,165,233,0.2); border: 1px solid var(--sky); color: #e0f2fe; }
+  .badge.purple { background: rgba(139,92,246,0.22); border-color: #c4b5fd; color: #ede9fe; }
+  .badge.green { background: rgba(34,197,94,0.2); border-color: #4ade80; color: #dcfce7; }
+  .hero h1 { margin: 0 0 8px; font-size: 30px; color: #fff; }
+  .hero p { margin: 0; color: #cbd5e1; font-size: 15.5px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .btn { background: var(--blue); color: #fff; border: none; border-radius: 9px; padding: 9px 18px; font-size: 14px; font-weight: 700; cursor: pointer; text-decoration: none; }
+  .btn.secondary { background: var(--surface); border: 1px solid var(--border); }
+  .btn.lang { background: var(--purple); }
+  .btn:hover { filter: brightness(1.1); }
+  .toc { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; margin-bottom: 24px; }
+  .toc h2 { margin: 0 0 10px; font-size: 18px; color: var(--sky); }
+  .toc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 18px; }
+  .toc a { color: #e2e8f0; text-decoration: none; font-size: 14px; padding: 4px 8px; border-radius: 6px; display: block; }
+  .toc a:hover { background: var(--surface); color: var(--sky); }
+  section.card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px 26px; margin-bottom: 22px; page-break-inside: avoid; }
+  section.card h2 { margin: 0 0 12px; font-size: 21px; color: var(--sky); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  section.card h3 { margin: 18px 0 8px; font-size: 16.5px; color: #f8fafc; }
+  .shot { margin: 14px 0 18px; background: #070c18; border: 1.5px solid var(--border); border-radius: 12px; padding: 10px; text-align: center; }
+  .shot img { max-width: 100%; height: auto; border-radius: 8px; display: block; margin: 0 auto; }
+  .shot .cap { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  .two-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid var(--border); padding: 9px 12px; text-align: left; vertical-align: top; }
+  th { background: var(--surface); color: var(--sky); font-weight: 700; }
+  tr:nth-child(even) td { background: rgba(30,41,59,0.35); }
+  .tip { background: rgba(14,165,233,0.12); border-left: 4px solid var(--blue); border-radius: 8px; padding: 12px 16px; margin: 12px 0; color: #e0f2fe; }
+  .pill-live { background: #dc2626; color: #fff; padding: 2px 8px; border-radius: 5px; font-weight: 700; font-size: 12.5px; }
+  .pill-prv { background: #16a34a; color: #fff; padding: 2px 8px; border-radius: 5px; font-weight: 700; font-size: 12.5px; }
+  .pill-ctl { background: #0284c7; color: #fff; padding: 2px 8px; border-radius: 5px; font-weight: 700; font-size: 12.5px; }
+  code { background: #0b1120; color: #fde68a; padding: 2px 6px; border-radius: 5px; font-family: Consolas, monospace; font-size: 13px; }
+  ul, ol { padding-left: 22px; margin: 6px 0 12px; }
+  li { margin-bottom: 6px; }
+  footer { text-align: center; padding: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+  footer strong { color: #c4b5fd; }
+  @media print {
+    body { background: #fff; color: #111; }
+    .toolbar { display: none; }
+    .hero, section.card, .toc { background: #fff; border-color: #cbd5e1; color: #111; box-shadow: none; }
+    .hero h1, section.card h2, section.card h3 { color: #0f172a; }
+    th { background: #f1f5f9; color: #0f172a; }
+    td, p, li { color: #1e293b; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="hero">
+    <div class="badge-row">
+      <span class="badge">BroadcastToolsStudio</span>
+      <span class="badge green">Windows 10 / 11 • Portable EXE</span>
+      <span class="badge purple">English &amp; Arabic Bilingual UI</span>
+    </div>
+    <h1>📖 Complete User Manual — PTZ Camera Pro Controller</h1>
+    <p>Comprehensive reference guide covering 6-camera PTZ control, ONVIF/VISCA Auto-Detect, Dual Live Monitors (RTSP/NDI + vMix), Physical Hardware Tally LED, AI Auto-Tracking &amp; Stage Guard, Offline AI Auto-Color, vMix-style Shortcuts, and Mobile/Tablet Remote + Voice Intercom.</p>
+    <div class="toolbar">
+      <a class="btn" href="../">🏠 BroadcastToolsStudio Home</a>
+      <a class="btn lang" href="UserManual_AR.html">🌐 الدليل باللغة العربية</a>
+      <button class="btn secondary" onclick="window.print()">🖨 Print / Save PDF</button>
+      <a class="btn secondary" href="#autodetect">🔍 Auto-Detect</a>
+      <a class="btn secondary" href="#vmix">🔗 vMix &amp; Tally LED</a>
+      <a class="btn secondary" href="#mobile">📱 Mobile &amp; Intercom</a>
+    </div>
+  </div>
+
+  <div class="toc">
+    <h2>📑 Table of Contents</h2>
+    <div class="toc-grid">
+      <a href="#overview">1. Main Interface, Grouped Toolbar &amp; Language Switch</a>
+      <a href="#autodetect">2. Camera &amp; VISCA Port Auto-Detect</a>
+      <a href="#vmix">3. vMix Integration, Tally Colors &amp; Hardware Tally LED</a>
+      <a href="#dualmonitors">4. Dual Live Monitors (Camera RTSP/NDI + vMix Program)</a>
+      <a href="#ptzpower">5. PTZ, Zoom/Focus, Speeds &amp; Parallel Power Deck</a>
+      <a href="#tracking">6. AI Auto-Tracking &amp; Stage Safe Zone Guard</a>
+      <a href="#motion">7. Smooth Constant-Speed Motion Paths (A → B → C)</a>
+      <a href="#presets">8. Quick Presets (1–12), Photo Capture &amp; Upload</a>
+      <a href="#shortcuts">9. Keyboard &amp; Xbox/Joystick Shortcuts (vMix Style)</a>
+      <a href="#isp">10. Offline AI Auto-Color &amp; Full 3G-SDI ISP Controls</a>
+      <a href="#mobile">11. Mobile/Tablet Web Remote, Voice Intercom &amp; Crew Chat</a>
+    </div>
+  </div>
+
+  <section id="overview" class="card">
+    <h2>1. Main Interface, Grouped Toolbar &amp; Instant Language Switch</h2>
+    <div class="shot">
+      <img src="images/v44_01_main_en.png" alt="PTZ Camera Pro Controller English Interface">
+      <div class="cap">Main broadcast studio interface in English (LTR): Grouped top toolbar, live Ping ms monitor, Dual Live Monitors, vMix Tally bar, PTZ + Zoom/Focus pad, AI Tracking, Motion Paths, Quick Presets, and instant 🌐 EN / عربي switch.</div>
+    </div>
+    <table>
+      <thead><tr><th style="width:230px;">Toolbar Control</th><th>Function &amp; Usage</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Status Pill + <code>📶 Ping ms</code></strong></td><td>Shows active camera power state (ON/OFF/Offline) and live network latency (Green &lt;40ms, Amber 40–150ms, Red &gt;150ms).</td></tr>
+        <tr><td><strong><code>⚙ Settings</code> / <code>🧠 AI Color</code></strong></td><td>Open full studio settings (6 cameras, Auto-Detect, vMix, Panels, Backup) or launch Offline AI Auto-Color &amp; Multi-Camera Match.</td></tr>
+        <tr><td><strong><code>📱 Mobile</code> / <code>🎙 PTT</code></strong></td><td>Open the Mobile/Tablet Director Hub (QR no-PIN login, Join Approvals, Group/Private Voice Intercom, Crew Chat). Hold <code>F9</code> or <code>🎙 PTT</code> to talk from the main window.</td></tr>
+        <tr><td><strong><code>🎥 Preview</code> / <code>📺 vMix Live</code></strong></td><td>Toggle the Camera Live Preview monitor and the second vMix Main Program Output monitor.</td></tr>
+        <tr><td><strong><code>🎮 Pad</code> / <code>⌨ Keys</code> / <code>🌐 Global Keys</code></strong></td><td>Enable Xbox/USB Joystick, in-app keyboard shortcuts, or Global Hotkeys that continue working even while vMix has window focus.</td></tr>
+        <tr><td><strong><code>ON / OFF / Reboot</code> + <code>All ON / All OFF</code></strong></td><td>Control the active camera or power all 6 cameras ON/OFF in parallel (~1 second) with safety confirmation.</td></tr>
+        <tr><td><strong><code>🌐 EN / عربي</code> + <code>Help ▾</code></strong></td><td>Switch the entire desktop UI live between English (LTR) and Arabic (RTL). <code>Help ▾</code> opens this User Manual, Update Checker, Support, and About.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="autodetect" class="card">
+    <h2>2. Automatic Camera &amp; VISCA Port Discovery (Auto-Detect)</h2>
+    <ol>
+      <li>Open <strong><code>⚙ Settings</code></strong> → <strong><code>📷 Cameras (1–6)</code></strong>.</li>
+      <li>Click <strong><code>🔍 Auto-Detect Cameras &amp; VISCA Ports</code></strong>.</li>
+      <li>The app scans your local subnet via <strong>ONVIF WS-Discovery</strong> and tests standard VISCA ports (<code>5678</code>, <code>1259</code>, <code>52381</code>, <code>2000</code>, <code>5679</code>) with real VISCA verification.</li>
+      <li>Click <strong><code>✔ Auto-Fill Discovered Cameras (1–6)</code></strong> and <strong><code>✔ Save &amp; Apply</code></strong>.</li>
+    </ol>
+  </section>
+
+  <section id="vmix" class="card">
+    <h2>3. vMix Integration, Tally Colors &amp; Physical Hardware Tally LED</h2>
+    <ul>
+      <li>Enable <code>Settings → Web Controller</code> in vMix (default port <code>8088</code>), then enter your vMix API URL (e.g. <code>http://192.168.1.100:8088/api</code>) in <strong><code>⚙ Settings → vMix &amp; Tally</code></strong>.</li>
+      <li>Click <strong><code>🔄 Fetch Real vMix Input Numbers</code></strong> in the Cameras tab to map each camera to its real vMix input (set <code>0</code> for cameras not connected to vMix).</li>
+      <li>Tally indicators: <span class="pill-live">🔴 LIVE — On Air</span> &nbsp; <span class="pill-prv">🟢 PREVIEW — Ready</span> &nbsp; <span class="pill-ctl">🔵 Active Control</span>.</li>
+      <li><strong>🔴🟢 Sync Physical Camera Tally LEDs:</strong> Automatically lights the physical Red/Green Tally LED on compatible PTZ cameras so presenters and cameramen can see live status in the hall.</li>
+      <li><strong>🛡 LIVE Camera Guard:</strong> Warns before moving a Red On-Air camera via presets or motion paths.</li>
+    </ul>
+  </section>
+
+  <section id="dualmonitors" class="card">
+    <h2>4. Dual Live Monitors (Camera RTSP/NDI + vMix Program)</h2>
+    <ul>
+      <li><strong>Top Monitor (Camera Preview):</strong> Ultra-smooth <code>RTSP (25–30 FPS)</code> via VLC (<code>stream2</code> fast or <code>stream1</code> HD), direct <code>NDI</code>, or fallback <code>Snapshot</code> mode. Dock Right, Left, Inline, or Pop-Out to a second screen.</li>
+      <li><strong>Bottom Monitor (vMix Main Program):</strong> Receive vMix output via <code>NDI</code>, <code>RTSP / URL</code>, or <code>🔴 Auto-Live</code> (automatically switches to the RTSP stream of whichever camera is LIVE in vMix — zero NDI required!).</li>
+    </ul>
+    <div class="tip"><strong>💡 Fast Offline NDI Setup:</strong> Copy <code>Processing.NDI.Lib.x64.dll</code> from your vMix PC (<code>C:\Program Files (x86)\vMix\ndi\</code>) right beside <code>PTZController_Portable.exe</code>, or install free NDI Tools, then click <strong><code>🔍 Scan NDI</code></strong>.</div>
+  </section>
+
+  <section id="ptzpower" class="card">
+    <h2>5. PTZ Movement, Zoom/Focus, Speeds &amp; Parallel Power Deck</h2>
+    <ul>
+      <li>8-way directional D-Pad with center <code>⌂ Home</code>, dedicated <code>Zoom + / −</code> and Focus controls (<code>AF Auto</code>, <code>MF Manual</code>, <code>OnePush</code>, <code>Near</code>, <code>Far</code>) right beside the arrows, plus <code>■ EMERGENCY STOP</code>.</li>
+      <li>3 one-click Speed Presets (<code>On-Air Slow</code>, <code>Medium</code>, <code>Preview Fast</code>) and 4 independent sliders (Pan, Tilt, Zoom, Preset Recall Speed).</li>
+      <li>Parallel batch power buttons (<code>⚡ All ON</code> / <code>⏻ All OFF</code>) and remote ONVIF/VISCA camera reboot.</li>
+    </ul>
+  </section>
+
+  <section id="tracking" class="card">
+    <h2>6. AI Auto-Tracking &amp; Stage Safe Zone Guard</h2>
+    <ul>
+      <li>Live color-coded <code>Tracking ON</code> (green) / <code>Tracking OFF</code> (red) buttons with <code>🎯</code> badge on the camera switcher (and automatic unsupported-model detection).</li>
+      <li><strong>Advanced Stage Safe Zone:</strong> Set Left &amp; Right stage limits and enable <code>🛡 Stage Guard</code> — if tracking accidentally follows someone into the audience, the camera automatically returns to Preset 1 and resumes tracking!</li>
+      <li>Includes Tracking Speed, Framing Size (Close / Half / Full), Auto-Resume on Preset 1, and LIVE Target Lock.</li>
+    </ul>
+  </section>
+
+  <section id="motion" class="card">
+    <h2>7. Smooth Constant-Speed Motion Paths (A → B → C)</h2>
+    <p>Right-click any of the 6 Motion Path tiles to open the Path Editor, record 2 or more waypoints, set smooth constant Pan/Tilt/Zoom speeds and pause delays, enable <code>Ping-Pong Loop</code>, test live, and save.</p>
+  </section>
+
+  <section id="presets" class="card">
+    <h2>8. Quick Presets (1–12), Custom Photo Capture &amp; Upload</h2>
+    <ul>
+      <li>5 mode buttons: <strong><code>Recall</code></strong>, <strong><code>Save</code></strong>, <strong><code>📷 Photo</code></strong>, <strong><code>Rename</code></strong>, and <strong><code>Clear</code></strong>.</li>
+      <li>Thumbnails render bright and clear with a crisp bottom label scrim and a large <strong><code>300×170</code> Hover Preview</strong>.</li>
+      <li><strong>Right-click any preset tile</strong> (or use <code>📷 Photo</code> mode) to capture a fresh live snapshot from the camera, upload any custom <code>.jpg / .png</code> image from your PC, or delete only the thumbnail without erasing the preset.</li>
+    </ul>
+  </section>
+
+  <section id="shortcuts" class="card">
+    <h2>9. Keyboard &amp; Xbox/Joystick Shortcuts (vMix Style)</h2>
+    <p>Click <strong><code>⌨ Shortcuts</code></strong> to add, edit, clone, or auto-capture (<code>Find</code>) any Keyboard or Xbox/USB Joystick binding. Apply interactive visual templates with one click, and enable <strong><code>🌐 Global Keys</code></strong> so shortcuts work even while operating inside vMix.</p>
+  </section>
+
+  <section id="isp" class="card">
+    <h2>10. Offline AI Auto-Color &amp; Full 3G-SDI ISP Controls</h2>
+    <ul>
+      <li><strong>🧠 AI Auto-Color &amp; Multi-Camera Match:</strong> Works 100% offline. Analyzes live frames (luma, shadows, highlights, RGB balance, saturation, noise) with Before/After preview + RGB histogram, and safely matches color across different camera models while respecting each model's native gain range.</li>
+      <li><strong>Full ISP Panel:</strong> Luminance, Contrast, Saturation, Hue, Sharpness, <code>2D NR (0–5)</code>, <code>3D NR (0–8)</code>, <code>LDC Lens Distortion (0–10)</code>, <code>❄ Preset Freeze</code>, Gamma, Gain Limit, Red/Blue Gain Tuning, Kelvin Color Temp, AWB Sensitivity, DRC, AE Brightness, B&amp;W, and Anti-Flicker (50Hz/60Hz with automatic CGI fallback).</li>
+    </ul>
+  </section>
+
+  <section id="mobile" class="card">
+    <h2>11. Mobile/Tablet Web Remote, Voice Intercom &amp; Crew Chat</h2>
+    <div class="shot">
+      <img src="images/v44_director_hub_en.png" alt="Mobile Director Hub English">
+      <div class="cap">PC Director Studio Hub: Single QR for instant no-PIN login, Dynamic Random PIN for manual URLs, Join Approvals, Group &amp; Private Voice Intercom, Director Priority Ducking, Quick Cues, and Live Crew Chat.</div>
+    </div>
+    <ul>
+      <li><strong>Zero-PIN QR Login &amp; Join Approvals:</strong> Cameramen scan one QR code to join instantly by name (no PIN needed). If connecting via manual URL, they enter the dynamic PIN or tap <strong><code>🙋 Request Director Approval</code></strong> for one-click approval from the control room.</li>
+      <li><strong>Persistent 12-Hour Sessions + PWA Wake Lock:</strong> Stays logged in across screen sleep/app switching and keeps the phone screen awake during live broadcasts.</li>
+      <li><strong>Group &amp; Private Voice Intercom (HTTPS):</strong> Talk to all cameramen at once or click <strong><code>🎯 Private</code></strong> beside one cameraman's name to speak privately to them alone. Includes Director Priority Ducking, individual/bulk Mute, Self-Mute, and <strong><code>F9</code></strong> hold-to-talk from the main window.</li>
+      <li><strong>Live Crew Chat &amp; Director Cues:</strong> Silent cameramen near the stage can send 1-tap quick replies or custom messages visible to everyone, while the Director can flash urgent cues directly onto Tally screens.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <strong>PTZ Camera Pro Controller</strong> &nbsp;•&nbsp; <strong>BroadcastToolsStudio</strong><br>
+    Portable Single-File Executable: <code>PTZController_Portable.exe</code> &nbsp;•&nbsp; Windows 10 / 11 Broadcast Studio Edition
+  </footer>
+</div>
+</body>
+</html>
