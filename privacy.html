@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PTZ Camera Pro Controller | BroadcastToolsStudio</title>
+  <style>
+    :root { --bg:#090F1E; --card:#111C33; --border:#253554; --text:#E2E8F0; --muted:#94A3B8; --accent:#38BDF8; --green:#22C55E; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:"Segoe UI", Tahoma, sans-serif; background:var(--bg); color:var(--text); line-height:1.7; padding:28px 16px; }
+    .wrap { max-width:860px; margin:0 auto; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px; }
+    .brand { font-size:20px; font-weight:700; color:var(--accent); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:18px; }
+    h1 { margin:0 0 8px; font-size:26px; color:#fff; }
+    h2 { margin:20px 0 8px; font-size:18px; color:var(--accent); }
+    p, li { color:var(--text); font-size:14.5px; }
+    .muted { color:var(--muted); font-size:13px; }
+    .badge { display:inline-block; background:#052e16; color:#86efac; border:1px solid #166534; padding:4px 12px; border-radius:999px; font-size:12.5px; font-weight:600; margin-bottom:10px; }
+    .btn { background:#1e293b; color:#fff; border:1px solid var(--border); padding:8px 16px; border-radius:8px; cursor:pointer; font-size:13.5px; font-weight:600; text-decoration:none; }
+    .btn:hover { background:#334155; }
+    a { color:var(--accent); }
+    [dir="rtl"] { text-align:right; }
+    .hidden { display:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">BroadcastToolsStudio</div>
+      <div>
+        <button class="btn" onclick="toggleLang()" id="langBtn">العربية</button>
+        <a class="btn" href="index.html">← Home</a>
+      </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <section class="card" id="en-sec" dir="ltr">
+      <div class="badge">Last Updated: December 19, 2026</div>
+      <h1>Privacy Policy — PTZ Camera Pro Controller</h1>
+      <p class="muted">Publisher: BroadcastToolsStudio</p>
+
+      <h2>1. Zero Personal Data Collection</h2>
+      <p><strong>PTZ Camera Pro Controller</strong> does <strong>not</strong> collect, transmit, sell, or share any personal information, telemetry, analytics, audio, video, or camera credentials with BroadcastToolsStudio or any third party.</p>
+
+      <h2>2. Local Network Operation Only</h2>
+      <p>All communication with your PTZ cameras (VISCA over IP, ONVIF, RTSP, NDI, HTTP snapshots) and vMix Web Controller occurs strictly inside your local area network (LAN). No video streams, images, or camera commands leave your network.</p>
+
+      <h2>3. Local Storage on Your Device</h2>
+      <p>Application configuration (<code>ptz_config.json</code>), preset thumbnail photos, and optional diagnostic crash logs (<code>ptz_crash.log</code>) are stored exclusively on your Windows PC inside your local user application data folder (<code>%LocalAppData%\BroadcastToolsStudio\PTZCameraProController\</code>).</p>
+
+      <h2>4. Offline AI Color Processing</h2>
+      <p>The built-in AI Auto-Color &amp; Multi-Camera Match feature runs 100% locally on your computer without any cloud API or internet connection.</p>
+
+      <h2>5. Optional Update Check</h2>
+      <p>When enabled, the application may make a read-only HTTPS request to the official GitHub Releases metadata file (<code>version.json</code>) solely to check whether a newer version is available. No user or device identifiers are sent. This feature can be disabled in Settings at any time.</p>
+
+      <h2>6. External Tools &amp; Links</h2>
+      <p>Optional features such as VLC playback or NDI discovery rely on components installed separately by the user. Opening the User Manual or Support links navigates to <a href="https://broadcasttoolsstudio.github.io">broadcasttoolsstudio.github.io</a> or <a href="https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/issues">GitHub Issues</a>.</p>
+
+      <h2>7. Contact &amp; Support</h2>
+      <p>For questions, bug reports, or privacy inquiries, please open an issue via the official repository: <a href="https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/issues">GitHub Support &amp; Issue Tracker</a>.</p>
+    </section>
+
+    <!-- ARABIC -->
+    <section class="card hidden" id="ar-sec" dir="rtl">
+      <div class="badge">آخر تحديث: 19 ديسمبر 2026</div>
+      <h1>سياسة الخصوصية — PTZ Camera Pro Controller</h1>
+      <p class="muted">الناشر: BroadcastToolsStudio</p>
+
+      <h2>1. عدم جمع أي بيانات شخصية</h2>
+      <p>لا يقوم برنامج <strong>PTZ Camera Pro Controller</strong> بجمع أو إرسال أو بيع أو مشاركة أي بيانات شخصية أو تحليلات أو بث فيديو أو صوت أو كلمات مرور مع BroadcastToolsStudio أو أي طرف ثالث.</p>
+
+      <h2>2. العمل داخل الشبكة المحلية فقط</h2>
+      <p>تتم جميع الاتصالات مع كاميرات PTZ (عبر VISCA / ONVIF / RTSP / NDI) وبرنامج vMix داخل شبكتك المحلية (LAN) فقط، ولا يغادر أي بث أو أمر شبكتك إطلاقاً.</p>
+
+      <h2>3. التخزين المحلي على جهازك</h2>
+      <p>تُحفظ إعدادات البرنامج (<code>ptz_config.json</code>) والصور المصغّرة للمواقع وسجل الأخطاء (<code>ptz_crash.log</code>) محلياً فقط على جهاز Windows الخاص بك داخل مجلد بيانات المستخدم (<code>%LocalAppData%\BroadcastToolsStudio\PTZCameraProController\</code>).</p>
+
+      <h2>4. معالجة الذكاء الاصطناعي محلياً</h2>
+      <p>تعمل ميزة الضبط الذكي ومطابقة الألوان (AI Auto-Color) محلياً بالكامل بدون إنترنت وبدون أي خدمات سحابية.</p>
+
+      <h2>5. التحقق الاختياري من التحديثات</h2>
+      <p>عند تفعيل خيار التحديثات، يرسل البرنامج طلباً للقراءة فقط عبر HTTPS إلى ملف <code>version.json</code> الرسمي للتحقق من وجود إصدار أحدث دون إرسال أي بيانات عن المستخدم أو الجهاز. يمكن تعطيل هذا الخيار من الإعدادات في أي وقت.</p>
+
+      <h2>6. الدعم والتواصل</h2>
+      <p>للاستفسارات أو الإبلاغ عن المشاكل أو أسئلة الخصوصية، يرجى استخدام صفحة الدعم الرسمية: <a href="https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/issues">GitHub Support &amp; Issue Tracker</a>.</p>
+    </section>
+  </div>
+  <script>
+    function toggleLang() {
+      var en = document.getElementById('en-sec');
+      var ar = document.getElementById('ar-sec');
+      var btn = document.getElementById('langBtn');
+      if (ar.classList.contains('hidden')) {
+        en.classList.add('hidden'); ar.classList.remove('hidden');
+        document.documentElement.dir = 'rtl'; document.documentElement.lang = 'ar';
+        btn.textContent = 'English';
+      } else {
+        ar.classList.add('hidden'); en.classList.remove('hidden');
+        document.documentElement.dir = 'ltr'; document.documentElement.lang = 'en';
+        btn.textContent = 'العربية';
+      }
+    }
+  </script>
+</body>
+</html>
