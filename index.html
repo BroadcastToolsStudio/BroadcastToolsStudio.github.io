@@ -119,11 +119,15 @@
     <h1 id="heroTitle">برنامج <span>PTZ Camera Pro Controller</span></h1>
     <p data-i18n="heroDesc">منظومة تحكم عربية وإنجليزية احترافية متكاملة لإدارة حتى 6 كاميرات PTZ مع ربط مباشر ببرنامج vMix — تضم البحث التلقائي عن الكاميرات والبورت، شاشتين مباشرتين (RTSP/NDI + بث vMix)، ألوان ولمبة Tally الفعلية، التتبع التلقائي، مسارات الحركة الثابتة، والذكاء الاصطناعي للألوان.</p>
     <div class="actions">
-      <a class="btn btn-primary" href="https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest/download/PTZController_Portable.exe" data-i18n="btnDlDirect">⬇ تحميل مباشر (PTZController_Portable.exe)</a>
-      <a class="btn btn-green" id="heroManualLink" href="manual/UserManual_AR.html" data-i18n="btnManual">📖 دليل المستخدم المصوّر</a>
+      <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NL0TXGS03F9" target="_blank" rel="noopener" style="background:linear-gradient(90deg,#0067b8,#0ea5e9);" data-i18n="btnStore">🪟 تثبيت من Microsoft Store (موصى به)</a>
+      <a class="btn btn-green" href="https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest/download/PTZController_Portable.exe" data-i18n="btnDlDirect">⬇ تحميل محمول (Portable .exe)</a>
+      <a class="btn btn-outline" id="heroManualLink" href="manual/UserManual_AR.html" data-i18n="btnManual">📖 دليل المستخدم المصوّر</a>
       <a class="btn btn-outline" href="https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases" data-i18n="btnReleases">📦 جميع الإصدارات على GitHub</a>
     </div>
     <div style="margin-top:14px; display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+      <a href="https://apps.microsoft.com/detail/9NL0TXGS03F9" target="_blank" rel="noopener">
+        <img src="https://img.shields.io/badge/Microsoft%20Store-Official%20App-0067b8?style=for-the-badge&logo=windows" alt="Microsoft Store Official App" style="height:28px; border-radius:6px;">
+      </a>
       <a href="https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases" target="_blank" rel="noopener">
         <img src="https://img.shields.io/github/downloads/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/total?label=Total%20Downloads&color=16a34a&style=for-the-badge" alt="Total Downloads" style="height:28px; border-radius:6px;">
       </a>
@@ -198,7 +202,7 @@ const SITE_I18N = {
     heroPill:'🚀 الإصدار الرسمي v4.3.3 Pro • مجاني ومحمول لـ Windows 10 / 11 • Hardware Tally + AI',
     heroTitle:'برنامج <span>PTZ Camera Pro Controller</span>',
     heroDesc:'منظومة تحكم عربية وإنجليزية احترافية متكاملة لإدارة حتى 6 كاميرات PTZ مع ربط مباشر ببرنامج vMix — تضم البحث التلقائي عن الكاميرات والبورت، شاشتين مباشرتين (RTSP/NDI + بث vMix)، ألوان ولمبة Tally الفعلية، التتبع التلقائي، مسارات الحركة الثابتة، والذكاء الاصطناعي للألوان.',
-    btnDlDirect:'⬇ تحميل مباشر (PTZController_Portable.exe)', btnManual:'📖 دليل المستخدم المصوّر', btnReleases:'📦 جميع الإصدارات على GitHub',
+    btnStore:'🪟 تثبيت من Microsoft Store (موصى به)', btnDlDirect:'⬇ تحميل محمول (Portable .exe)', btnManual:'📖 دليل المستخدم المصوّر', btnReleases:'📦 جميع الإصدارات على GitHub',
     m1k:'الإصدار الحالي', m1v:'v4.3.3 Pro (Portable)', m2k:'حجم الملف', m2v:'~752 KB (ملف واحد بدون تثبيت)', m3k:'البروتوكولات واللغات', m4k:'الترخيص', m4v:'مجاني للاستخدام غير التجاري',
     secFeat:'✨ إمكانيات البرنامج الكاملة',
     f1t:'🔍 بحث تلقائي عن الكاميرات والبورت (Auto Detect)', f1d:'يمسح الشبكة المحلية تلقائياً عبر ONVIF وفحص بورتات VISCA القياسية (5678 / 1259 / 52381 / 2000) لاكتشاف الكاميرات وتعبئتها بضغطة زر.',
@@ -211,7 +215,7 @@ const SITE_I18N = {
     f8t:'🧠 AI ألوان آمن بين الموديلات + 2D/3D NR و LDC و Freeze', f8d:'تحليل محلي للألوان ومطابقة ذكية آمنة بين الموديلات المختلفة، مع 2D NR و 3D NR و LDC وتجميد الانتقال (Preset Freeze) وحرارة اللون K وحساسية AWB و DRC و Gamma.',
     secBroch:'🖼 البروشور التعريفي الرسمي (عربي / English)',
     secHash:'🔐 التحقق من سلامة الملف وتشغيله على Windows 10 / 11', hashLabel:'بصمة التحقق الرسمية SHA-256 لملف PTZController_Portable.exe (الإصدار v4.3.3 Pro):',
-    smartTip:'عند التشغيل الأول قد يعرض Windows SmartScreen تنبيهاً لأن الملف مستقل وغير مسجّل بشهادة تجارية — اضغط More info ثم Run anyway.',
+    smartTip:'عند التثبيت من Microsoft Store لن تظهر أي تحذيرات — أما ملف Portable .exe المستقل فقد يعرض SmartScreen تنبيهاً، اضغط More info ثم Run anyway.',
     secUp:'🛠 برامج BroadcastToolsStudio القادمة', soon:'قريباً',
     r1t:'📱 التحكم بالجوال والآيباد + Intercom & Crew Chat (v4.4)', r1d:'تطبيق PWA محلي عبر Wi-Fi بمسح QR بدون PIN، طلب موافقة الدخول، شاشة Tally، محادثة صوتية جماعية وخاصة مع المصورين، وشات مباشر.',
     r2t:'📝 مدير العناوين السفلية العربي/الإنجليزي لـ vMix', r2d:'أداة سريعة لتبديل أسماء المتحدثين والعناوين السفلية (Lower Thirds) في vMix بضغطة زر مع قوالب أنيقة.',
@@ -226,7 +230,7 @@ const SITE_I18N = {
     heroPill:'🚀 Official Release v4.3.3 Pro • Free Portable Windows 10/11 App • Hardware Tally + AI',
     heroTitle:'<span>PTZ Camera Pro Controller</span>',
     heroDesc:'A professional bilingual (English & Arabic) broadcast suite for controlling up to 6 PTZ cameras with direct vMix integration — featuring ONVIF/VISCA Auto-Detect, Dual Live Monitors (RTSP/NDI + vMix), Physical Hardware Tally LEDs, AI Auto-Tracking, Smooth Motion Paths, and Offline AI Auto-Color.',
-    btnDlDirect:'⬇ Direct Download (PTZController_Portable.exe)', btnManual:'📖 Illustrated User Manual', btnReleases:'📦 All Releases on GitHub',
+    btnStore:'🪟 Get it from Microsoft Store (Recommended)', btnDlDirect:'⬇ Portable EXE (GitHub)', btnManual:'📖 Illustrated User Manual', btnReleases:'📦 All Releases on GitHub',
     m1k:'Latest Release', m1v:'v4.3.3 Pro (Portable)', m2k:'File Size', m2v:'~752 KB (Single EXE, Zero Install)', m3k:'Protocols & Languages', m4k:'License', m4v:'Free for Non-Commercial Use',
     secFeat:'✨ Complete Studio Capabilities',
     f1t:'🔍 Auto-Detect Cameras & VISCA Ports', f1d:'Scans your LAN via ONVIF WS-Discovery and probes standard VISCA ports (5678 / 1259 / 52381 / 2000) to auto-fill up to 6 cameras in one click.',
